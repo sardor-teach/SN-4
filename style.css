@@ -1,0 +1,9 @@
+h1 {
+        font-size: 50px;
+        background-color: black;
+        color: red;
+        font-family: Verdana ;
+        margin: auto;
+        align-items: center;
+        justify-content: center;text-align: center;
+    }
